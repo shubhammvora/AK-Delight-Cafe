@@ -9,10 +9,14 @@ This project showcases a variety of static web pages that simulate a real cafe's
 🔐 Auth UI Mockups: A stylized Login and Sign-Up page with interactive tabs and placeholder social media integration.
 📱 Styled Layouts: Built using a combination of Tailwind CSS (for the homepage) and custom CSS (for product and login pages).
 🛠️ Tech Stack
+
+
 HTML5: Semantic markup for page structure.
 CSS / Tailwind CSS: Custom styles and utility classes for layouts and animations.
 Vanilla JavaScript: Handling DOM manipulation, state management (cart logic), and search features.
 Font Awesome: Iconography used throughout the site.
+
+
 📁 Project Structure
 ├── homepg.html          # Main landing page & cafe atmosphere
 ├── homepg.css           # Custom styling for the homepage
